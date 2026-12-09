@@ -1,20 +1,20 @@
 {
-  "name": "pyvcd",
-  "package": "pyvcd",
-  "version": "1.0.0",
-  "title": "مكتبة pyvcd — مكتبة vcd للغة APL للغة APL",
-  "description": "مكتبة vcd للغة APL. كلمات عربية للغة APL تلف حزمة vcd.",
-  "entry": "pyvcd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyvcd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyvcd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyvcd"
+ "name": "pyvcd",
+ "package": "pyvcd",
+ "version": "1.0.0",
+ "title": "مكتبة pyvcd للغة APL",
+ "description": "مكتبة vcd للغة APL. كلمات عربية للغة APL تلف حزمة vcd.",
+ "entry": "pyvcd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyvcd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyvcd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyvcd"
 }
